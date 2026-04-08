@@ -1,0 +1,8 @@
+# Gestionale Mezzi – dipendenze Python
+# ======================================
+# Il backend usa solo la stdlib Python (>= 3.9).
+# Nessun pacchetto esterno obbligatorio.
+#
+# Facoltativo (legacy WebAuthn – non usato dal frontend):
+# cryptography>=41.0
+# cbor2>=5.5
